@@ -11,6 +11,7 @@
         </div>
         <thead>
             <tr>
+                <th>ID</th>
                 <th>Nombre</th>
                 <th>Descripción</th>
                  <th></th>
@@ -21,6 +22,7 @@
         <tbody>
             @foreach($categorias as $categ)
                 <tr>
+                    <td>{{$categ->id}}</td>
                     <td>{{ $categ->nombre }}</td>
                     <td>{{ $categ->descripcion }}</td>
                     <td>

@@ -11,6 +11,7 @@
         </div>
         <thead>
             <tr>
+                <th>ID</th>
                 <th>Nombre</th>
                 <th>Precio</th>
                 <th>Stock</th>
@@ -23,6 +24,7 @@
         <tbody>
             @foreach($productos as $prod)
                 <tr>
+                    <td>{{ $prod->id}}</td>
                     <td>{{ $prod->nombre }}</td>
                     <td>{{ $prod->precio }}</td>
                     <td>{{ $prod->stock }}</td>
