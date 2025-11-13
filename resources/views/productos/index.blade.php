@@ -3,7 +3,7 @@
 @section('title', 'Lista de productos')
 @section('nav-titulo', 'Página de Productos')
 @section('content')
-<button class="btn btn-success mb-3" onclick="location.href='{{ route('productos.create') }}'">Añadir producto</button>
+<button class="btn btn-success mb-3" onclick="location.href='{{ route('productos.create')}}'">Añadir producto</button>
     @if($productos->count())
 
         <div class="table-responsive">
@@ -12,6 +12,7 @@
         <thead>
             <tr>
                 <th>ID</th>
+                <th>Categoria</th>
                 <th>Nombre</th>
                 <th>Precio</th>
                 <th>Stock</th>
@@ -25,6 +26,7 @@
             @foreach($productos as $prod)
                 <tr>
                     <td>{{ $prod->id}}</td>
+                    <td>{{ $prod->categoria->nombre}}</td>
                     <td>{{ $prod->nombre }}</td>
                     <td>{{ $prod->precio }}</td>
                     <td>{{ $prod->stock }}</td>
